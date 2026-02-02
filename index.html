@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aakash K S | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <canvas id="nerve-system"></canvas>
+
+    <header class="glass-header">
+        <nav>
+            <div class="logo">KSA</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <div class="profile-container">
+                    <img src="profile_avatar.png" alt="Aakash K S" class="profile-avatar floating-animation">
+                </div>
+                <span class="greeting">Hello, I'm</span>
+                <h1>Aakash K S</h1>
+                <p class="subtitle">Bsc-Cs Student & Aspiring MERN Stack Developer</p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn primary">View Projects</a>
+                    <a href="#contact" class="btn secondary">Contact Me</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="content-section">
+            <div class="glass-card">
+                <h2>About Me</h2>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>I am a dedicated Bachelor of Science (Bsc) student at A.R.C Viswanathan
+                            College. I am passionate about technology and building modern web solutions.</p>
+                        <p>I am currently mastering the <strong>MERN Stack</strong> (MongoDB, Express.js, React,
+                            Node.js) at <strong>Livewireindia</strong>, equipping myself with full-stack development
+                            skills.</p>
+                        <p>With a strong foundation in academic excellence and extra-curricular achievements like
+                            Typewriting (English Junior - Distinction), I am eager to apply my skills in the real world.
+                        </p>
+
+                        <div class="personal-info">
+                            <div class="info-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>No 15/1 Uthira South Street, Kuttalam, Mayiladuthurai</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-envelope"></i>
+                                <span>ksaakash2000@gmail.com</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="content-section">
+            <h2 class="section-title">Education Journey</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content glass-card">
+                        <span class="date">2016</span>
+                        <h3>SSLC (10th Grade)</h3>
+                        <p class="institution">Raj Vidyalaya Matric, Higher Secondary School, Kuttalam.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content glass-card">
+                        <span class="date">2018</span>
+                        <h3>HSC (12th Grade)</h3>
+                        <p class="institution">Rice City Matric, Higher Secondary School, Aduthurai.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content glass-card">
+                        <span class="date">2019 - 2022</span>
+                        <h3>Bachelor of Science (Bsc)</h3>
+                        <p class="institution">A.R.C Viswanathan College, Sitharkadu, Mayiladuthurai</p>
+
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="section-title" style="margin-top: 3rem;">Certifications</h2>
+            <div class="cert-grid">
+                <div class="cert-card glass-card">
+                    <i class="fas fa-keyboard"></i>
+                    <h3>Typewriting English Junior</h3>
+                    <p>First Class with Distinction</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="content-section">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card glass-card">
+                    <div class="project-image">
+                        <img src="project_ecommerce.png" alt="E-Commerce Platform">
+                        <div class="overlay">
+                            <a href="#" class="view-btn"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Neo-Shop E-Commerce</h3>
+                        <p>A full-stack e-commerce platform built with MERN stack featuring user authentication, product
+                            management, and payment gateway integration.</p>
+                        <div class="tags">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass-card">
+                    <div class="project-image">
+                        <img src="project_social.png" alt="Social Media Dashboard">
+                        <div class="overlay">
+                            <a href="#" class="view-btn"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Aurora Social</h3>
+                        <p>A vibrant social media dashboard with real-time analytics, glassmorphism UI, and interactive
+                            data visualization.</p>
+                        <div class="tags">
+                            <span>React</span>
+                            <span>Chart.js</span>
+                            <span>CSS3</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glass-card">
+                    <div class="project-image">
+                        <img src="project_chat.png" alt="Chat Application">
+                        <div class="overlay">
+                            <a href="#" class="view-btn"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Live Chat App</h3>
+                        <p>Real-time messaging application with instant notifications, group chats, and dark mode
+                            interface.</p>
+                        <div class="tags">
+                            <span>Socket.io</span>
+                            <span>Express</span>
+                            <span>React</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card glass-card">
+                    <div class="project-image">
+                        <img src="project_task.png" alt="Task Management">
+                        <div class="overlay">
+                            <a href="#" class="view-btn"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>FlowState Task Manager</h3>
+                        <p>Productivity tool with Kanban boards, drag-and-drop functionality, and team collaboration
+                            features.</p>
+                        <div class="tags">
+                            <span>React DnD</span>
+                            <span>Redux</span>
+                            <span>Firebase</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card glass-card">
+                    <div class="project-image">
+                        <img src="project_portfolio.png" alt="Portfolio Design">
+                        <div class="overlay">
+                            <a href="#" class="view-btn"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Creative Portfolio</h3>
+                        <p>A minimalist portfolio template designed for creatives, featuring smooth transitions and
+                            typography-focused layout.</p>
+                        <div class="tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>GSAP</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="content-section">
+            <div class="glass-card contact-card">
+                <h2>Get In Touch</h2>
+                <p>Feel free to reach out for collaborations or just a friendly hello</p>
+
+                <div class="contact-details">
+                    <a href="mailto:ksaakash2000@gmail.com" class="contact-link">
+                        <i class="fas fa-envelope"></i>
+                        ksaakash2000@gmail.com
+                    </a>
+                    <a href="tel:+918015912838" class="contact-link">
+                        <i class="fas fa-phone"></i>
+                        +91 8015912838
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Bhuvaneswaran M. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
